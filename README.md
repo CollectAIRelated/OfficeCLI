@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`2900a4a20f49d6a94384d6ea7fb8cc0120999825`](https://github.com/iOfficeAI/OfficeCLI/commit/2900a4a20f49d6a94384d6ea7fb8cc0120999825)。
+- 当前基于正式发布版 v1.0.165，对应提交为 [`b7f745c47e596795ca699e083dc23a43eed23c88`](https://github.com/iOfficeAI/OfficeCLI/commit/b7f745c47e596795ca699e083dc23a43eed23c88)。
+
+----
+
 # OfficeCLI
 
 > **OfficeCLI is the world's first and the best Office suite designed for AI agents.**
